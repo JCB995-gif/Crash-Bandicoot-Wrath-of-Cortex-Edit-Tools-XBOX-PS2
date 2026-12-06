@@ -6,8 +6,8 @@ programs to put the changed files back into the game.
 
 | Folder | Version of the game | Blender add-on | Windows tools |
 |---|---|---|---|
-| [`crashwoc-ps2`](crashwoc-ps2/README.md) | PS2 | scenes `.gsc`, characters `.ghg`, animations `.ani` / `.bsa` (from `CHARS.DAT`) | **PS2 Disc**, **RNC Pack** |
-| [`crashwoc-xbox`](crashwoc-xbox/README.md) | Xbox (NTSC, PAL, demo) | models `.hgo`, scenes `.nux` / `.nus`, animations `.ani` / `.bsa` | **XBE Patch** |
+| [`crashwoc-ps2`](crashwoc_ps2/README.md) | PS2 | scenes `.gsc`, characters `.ghg`, animations `.ani` / `.bsa` (from `CHARS.DAT`) | **PS2 Disc**, **RNC Pack** |
+| [`crashwoc-xbox`](crashwoc_xbox/README.md) | Xbox (NTSC, PAL, demo) | models `.hgo`, scenes `.nux` / `.nus`, animations `.ani` / `.bsa` | **XBE Patch** |
 
 Each folder's README explains everything in detail.
 
